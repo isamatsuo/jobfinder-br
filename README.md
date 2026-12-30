@@ -8,10 +8,7 @@ Python, pandas, matplotlib e Google Colab
 ## Resultado
 ![Habilidades pedidas](habilidades.png)
 
-Em 10 vagas (5 presenciais em Ribeirão Preto e 5 remotas), organização apareceu em 3.
-Python, automação, suporte e lógica apareceram em 2 cada.
-A amostra ainda é pequena, então os números são apenas um primeiro retrato.
+Em 30 vagas de estágio, aprendizagem e início de carreira em TI (14 presenciais, 14 remotas e 2 híbridas), Excel apareceu em 8, Python e SQL em 7, Power BI em 6 e suporte em 5.
 
 ## Próximos passos
-- Chegar a 30 vagas
 - Filtrar vagas por habilidade e modalidade
